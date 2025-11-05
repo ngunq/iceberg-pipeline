@@ -63,7 +63,7 @@ iceberg-pipeline/
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/ngunq/iceberg-pipeline.git
 cd iceberg-pipeline
 
 # Install dependencies
